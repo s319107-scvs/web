@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聯絡表單 - 玩偶星球</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 頁首導覽列 -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🪐 玩偶星球</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">最新消息</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="productDropdown" role="button" data-bs-toggle="dropdown">商品分類</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="plush.html">絨毛娃娃</a></li>
+                            <li><a class="dropdown-item" href="anime.html">動漫角色娃娃</a></li>
+                            <li><a class="dropdown-item" href="limited.html">限量收藏娃娃</a></li>
+                            <li><a class="dropdown-item" href="festival.html">節慶主題娃娃</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="shopping.html">購物車</a></li>
+                    <li class="nav-item"><a class="nav-link" href="game.html">商品遊戲</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown">關於我們</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about.html">品牌故事與理念</a></li>
+                            <li><a class="dropdown-item active" href="contact.html">聯絡表單</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 頁面標題區 -->
+    <header class="page-header text-center py-4 shadow-sm">
+        <div class="container">
+            <h1 class="fw-bold">✉ 聯絡我們</h1>
+            <p class="lead mb-0">無論你是地球人還是外星訪客，有任何問題都歡迎留言給我們！</p>
+        </div>
+    </header>
+
+    <!-- 主要內容區：精緻置中表單 -->
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                
+                <div class="card border-0 shadow-lg p-4 p-md-5 bg-white rounded-4">
+                    <h3 class="fw-bold text-center mb-4 text-dark">填寫聯絡表單</h3>
+                    
+                    <form action="#" method="POST" id="contactForm" onsubmit="handleFormSubmit(event)">
+                        
+                        <!-- 姓名欄位 -->
+                        <div class="mb-3">
+                            <label for="userName" class="form-label fw-bold">您的姓名 / 稱呼</label>
+                            <input type="text" class="form-control rounded-pill px-3 py-2" id="userName" placeholder="請輸入您的名字" required>
+                        </div>
+
+                        <!-- 性別欄位：創意下拉選單 -->
+                        <div class="mb-3">
+                            <label for="userGender" class="form-label fw-bold">性別類別</label>
+                            <select class="form-select rounded-pill px-3 py-2" id="userGender" required>
+                                <option value="" disabled selected>-- 請選擇您的類別 --</option>
+                                <option value="生理男">生理男 </option>
+                                <option value="生理女">生理女 </option>
+                                <option value="非人類">非人類 </option>
+                            </select>
+                        </div>
+
+                        <!-- 電子信箱 -->
+                        <div class="mb-3">
+                            <label for="userEmail" class="form-label fw-bold">電子信箱</label>
+                            <input type="email" class="form-control rounded-pill px-3 py-2" id="userEmail" placeholder="example@email.com" required>
+                        </div>
+
+                        <!-- 聯絡電話 -->
+                        <div class="mb-3">
+                            <label for="userPhone" class="form-label fw-bold">聯絡電話</label>
+                            <input type="tel" class="form-control rounded-pill px-3 py-2" id="userPhone" placeholder="0912-345678">
+                        </div>
+
+                        <!-- 意見回饋文字框 -->
+                        <div class="mb-4">
+                            <label for="userMessage" class="form-label fw-bold">您的訊息 / 意見回饋</label>
+                            <textarea class="form-control rounded-3 p-3" id="userMessage" rows="5" placeholder="想對玩偶星球說些什麼呢？請在這裡寫下您的想法..." required></textarea>
+                        </div>
+
+                        <!-- 送出按鈕 -->
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-submit w-100 py-2.5 fs-5 rounded-pill shadow-sm fw-bold">
+                                🚀 確認送出訊息
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- 頁尾版權聲明 -->
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p class="mb-0">🪐© 2026 資二甲319107李安信 All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+/* ==========================================================================
+   玩偶星球 - 全域核心樣式與導覽設定
+   ========================================================================== */
+body {
+    background-color: #f8f9fa;
+    font-family: "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+    color: #333333;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.4rem;
+    color: #4a3b32 !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #555555 !important;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #ff6b6b !important;
+}
+
+/* 頁面精美標題區 */
+.page-header {
+    background: linear-gradient(135deg, #fff5f5 0%, #ffe3e3 100%);
+    border-bottom: 1px solid #f1f1f1;
+    color: #4a3b32;
+}
+
+/* ==========================================================================
+   商品列表響應式排版 (第 3~6 頁專用：確保大螢幕下 5 個商品並排不掉落)
+   ========================================================================== */
+@media (min-width: 1200px) {
+    .row-cols-xl-5 > * {
+        flex: 0 0 20%;
+        max-width: 20%;
+    }
+}
+
+.product-card {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+    border-radius: 16px !important;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08) !important;
+}
+
+.product-card img {
+    height: 200px;
+    object-fit: cover;
+    background-color: #fafafa;
+}
+
+/* 按鈕美化 */
+.btn-add-cart {
+    background-color: #ff6b6b;
+    color: #ffffff;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+    border: none;
+}
+
+.btn-add-cart:hover {
+    background-color: #fa5252;
+    color: #ffffff;
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ff8787 100%);
+    color: white;
+    border: none;
+    transition: opacity 0.2s;
+}
+
+.btn-submit:hover {
+    opacity: 0.95;
+    color: white;
+}
+
+/* ==========================================================================
+   第 8 頁：商品遊戲夾娃娃機專用樣式
+   ========================================================================== */
+.claw-machine-window {
+    background: linear-gradient(to bottom, #eef2f3, #8e9eab);
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.15);
+}
+
+#game-claw {
+    left: 50%;
+}
+
+.shadow-inner {
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.06);
+}
+
+.animate-pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.03); opacity: 0.9; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* 基礎樣式 */
+body {
+    background-color: #fff9fa;
+    font-family: "Microsoft JhengHei", sans-serif;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #ff6b81 !important;
+}
+
+/* 跑馬燈專用樣式 */
+.marquee-box {
+    background-color: #ffe4e6;
+    color: #ff4757;
+    padding: 8px 0;
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   🌸 追加：療癒馬卡龍風夾娃娃機動態與微調樣式 (絕不影響其他網頁)
+   ========================================================================== */
+/* 慢速療癒系漂浮 */
+.animate-float {
+    animation: floatAnimation 4s ease-in-out infinite;
+}
+@keyframes floatAnimation {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-6px) rotate(2deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* 磨砂甜點按鈕溫和動畫 */
+.arcade-btn {
+    transition: all 0.2s ease-in-out;
+}
+.arcade-btn:hover {
+    background: #ffb3c1 !important;
+    color: #fff !important;
+    transform: translateY(-2px);
+}
+.arcade-btn-red:hover {
+    filter: brightness(1.05);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 77, 109, 0.3) !important;
+}
+
+/* 日系公仔木質邊框 */
+.decoration-item {
+    border: 2px solid #fff5f6 !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 10px rgba(255, 179, 193, 0.2) !important;
+    transition: all 0.2s ease;
+}
+.decoration-item:hover {
+    border-color: #ffccd5 !important;
+    transform: scale(1.05);
+}
+
+/* 機械爪柔和搖晃擺動 */
+.animate-claw-left {
+    animation: clawWiggleLeft 2s ease-in-out infinite alternate;
+}
+@keyframes clawWiggleLeft {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(8deg); }
+}
+.animate-claw-right {
+    animation: clawWiggleRight 2s ease-in-out infinite alternate;
+}
+@keyframes clawWiggleRight {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(-8deg); }
+}
+

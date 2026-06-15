@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>限量收藏娃娃 - 玩偶星球</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🪐 玩偶星球</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">最新消息</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="productDropdown" role="button" data-bs-toggle="dropdown">商品分類</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="plush.html">絨毛娃娃</a></li>
+                            <li><a class="dropdown-item" href="anime.html">動漫角色娃娃</a></li>
+                            <li><a class="dropdown-item active" href="limited.html">限量收藏娃娃</a></li>
+                            <li><a class="dropdown-item" href="festival.html">節慶主題娃娃</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="shopping.html">購物車</a></li>
+                    <li class="nav-item"><a class="nav-link" href="game.html">商品遊戲</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown">關於我們</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about.html">品牌故事與理念</a></li>
+                            <li><a class="dropdown-item" href="contact.html">聯絡表單</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header text-center py-4 shadow-sm">
+        <div class="container">
+            <h1 class="fw-bold">💎 限量收藏娃娃專區</h1>
+            <p class="lead mb-0">高級工藝與絕版絕配，屬於收藏家們的頂級布偶</p>
+        </div>
+    </header>
+
+    <main class="container-fluid px-4 my-5">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-3 row-cols-xl-5 g-3 justify-content-center">
+            
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm product-card">
+                    <img src="image/limited1.jpg" class="card-img-top" alt="夢幻彩色泰迪熊">
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title fw-bold">夢幻彩色泰迪熊</h5>
+                        <p class="card-text text-muted small">特殊漸層絲絨布料，在不同光線下會折射出夢幻極光色彩。</p>
+                        <div class="mt-auto">
+                            <p class="text-danger fw-bold fs-5 mb-2">NT$ 1,680</p>
+                            <div class="input-group input-group-sm mb-3 mx-auto" style="max-width: 120px;">
+                                <button class="btn btn-outline-secondary" type="button" onclick="changeQty('qty-limited1', -1)">-</button>
+                                <input type="number" class="form-control text-center fw-bold" id="qty-limited1" value="1" min="1">
+                                <button class="btn btn-outline-secondary" type="button" onclick="changeQty('qty-limited1', 1)">+</button>
+                            </div>
+                            <button class="btn btn-add-cart w-100 rounded-pill py-2" onclick="addToCartWithQty('夢幻彩色泰迪熊', 1680, 'qty-limited1')">加入購物車 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm product-card">
+                    <img src="image/limited2.jpg" class="card-img-top" alt="復古宮廷風提琴兔">
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title fw-bold">復古宮廷風提琴兔</h5>
+                        <p class="card-text text-muted small">精緻蕾絲服裝全手工縫製，附迷你木製小提琴，極具收藏價值。</p>
+                        <div class="mt-auto">
+                            <p class="text-danger fw-bold fs-5 mb-2">NT$ 2,200</p>
+                            <div class="input-group input-group-sm mb-3 mx-auto" style="max-width: 120px;">
+                                <button class="btn btn-outline-secondary" type="button" onclick="changeQty('qty-limited2', -1)">-</button>
+                                <input type="number" class="form-control text-center fw-bold" id="qty-limited2" value="1" min="1">
+                                <button class="btn btn-outline-secondary" type="button" onclick="changeQty('qty-limited2', 1)">+</button>
+                            </div>
+                            <button class="btn btn-add-cart w-100 rounded-pill py-2" onclick="addToCartWithQty('復古宮廷風提琴兔', 2200, 'qty-limited2')">加入購物車 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm product-card">
+                    <img src="image/limited3.jpg" class="card-img-top" alt="吉伊卡哇Baby新系列">
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title fw-bold">吉伊卡哇Baby新系列</h5>
+                        <p class="card-text text-muted small">知名設計師設計，變成寶寶也很可愛，衣服採用特殊材料製作。</p>
+                        <div class="mt-auto">
+                            <p class="text-danger fw-bold fs-5 mb-2">NT$ 2,800</p>
+                            <div class="input-group input-group-sm mb-3 mx-auto" style="max-width: 120px;">
+                                <button class="btn btn-outline-secondary" type="button" onclick="changeQty('qty-limited3', -1)">-</button>
+                                <input type="number" class="form-control text-center fw-bold" id="qty-limited3" value="1" min="1">
+                                <button class="btn btn-outline-secondary" type="button" onclick="changeQty('qty-limited3', 1)">+</button>
+                            </div>
+                            <button class="btn btn-add-cart w-100 rounded-pill py-2" onclick="addToCartWithQty('吉伊卡哇Baby新系列', 2800, 'qty-limited3')">加入購物車 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm product-card">
+                    <img src="image/limited4.jpg" class="card-img-top" alt="三麗鷗情人節娃娃">
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title fw-bold">三麗鷗情人節娃娃</h5>
+                        <p class="card-text text-muted small">三麗鷗情人節聯名款，可遇不可求，快來帶回家。</p>
+                        <div class="mt-auto">
+                            <p class="text-danger fw-bold fs-5 mb-2">NT$ 1,980</p>
+                            <div class="input-group input-group-sm mb-3 mx-auto" style="max-width: 120px;">
+                                <button class="btn btn-outline-secondary" type="button" onclick="changeQty('qty-limited4', -1)">-</button>
+                                <input type="number" class="form-control text-center fw-bold" id="qty-limited4" value="1" min="1">
+                                <button class="btn btn-outline-secondary" type="button" onclick="changeQty('qty-limited4', 1)">+</button>
+                            </div>
+                            <button class="btn btn-add-cart w-100 rounded-pill py-2" onclick="addToCartWithQty('三麗鷗情人節娃娃', 1980, 'qty-limited4')">加入購物車 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm product-card">
+                    <img src="image/limited5.jpg" class="card-img-top" alt="夏季限定長尾山雀">
+                    <div class="card-body d-flex flex-column text-center">
+                        <h5 class="card-title fw-bold">夏季限定長尾山雀</h5>
+                        <p class="card-text text-muted small">夏季限定太可愛，玩偶、頭枕療癒登場。</p>
+                        <div class="mt-auto">
+                            <p class="text-danger fw-bold fs-5 mb-2">NT$ 2,450</p>
+                            <div class="input-group input-group-sm mb-3 mx-auto" style="max-width: 120px;">
+                                <button class="btn btn-outline-secondary" type="button" onclick="changeQty('qty-limited5', -1)">-</button>
+                                <input type="number" class="form-control text-center fw-bold" id="qty-limited5" value="1" min="1">
+                                <button class="btn btn-outline-secondary" type="button" onclick="changeQty('qty-limited5', 1)">+</button>
+                            </div>
+                            <button class="btn btn-add-cart w-100 rounded-pill py-2" onclick="addToCartWithQty('夏季限定長尾山雀', 2450, 'qty-limited5')">加入購物車 🛒</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p class="mb-0">🪐© 2026 資二甲319107李安信 All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
